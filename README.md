@@ -13,7 +13,7 @@
 
 A calmer way to turn study goals into momentum: focus timers, weekly missions, subject search, and progress tracking in one responsive planner.
 
-### [Gauss-Seidel Solver](https://elen199.github.io/matrix-math-solver/gauss-seidel-solver.html)
+### [Gauss-Seidel Solver](https://github.com/ELEN199/matrix-math-solver/blob/main/gauss-seidel-solver.html)
 
 An interactive numerical-methods tool for entering matrices, choosing parameters, and exploring Gauss-Seidel iterations.
 
